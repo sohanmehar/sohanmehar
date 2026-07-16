@@ -309,7 +309,7 @@ Worked on the design and development of a production-oriented MERN Stack applica
 
 | Recognition | Details |
 |-------------|---------|
-| 🎓 Academic Excellence | Maintained **9.08 CGPA** in B.Tech Computer Engineering at PICT |
+| 🎓 Academic Excellence | Maintained **9.09 CGPA** in B.Tech Computer Engineering at PICT |
 | 💼 Software Internship | Successfully completed a Project-Based Software Development Internship at PICT |
 | 🚀 Product Development | Built and deployed multiple full-stack MERN applications |
 | ☁ Cloud Deployment | Experience deploying applications using Vercel, Render and MongoDB Atlas |
