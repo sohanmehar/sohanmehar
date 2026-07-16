@@ -10,7 +10,7 @@
 
 <img src="https://img.shields.io/badge/PICT-Computer%20Engineering-6D28D9?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/CGPA-9.08%2F10-4F46E5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CGPA-9.09%2F10-4F46E5?style=for-the-badge"/>
 
 <img src="https://img.shields.io/badge/Software%20Engineering-MERN%20Developer-7C3AED?style=for-the-badge"/>
 
