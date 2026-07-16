@@ -272,3 +272,126 @@ A continuously growing collection of coding interview solutions, algorithm imple
 </details>
 
 ---
+
+---
+
+# Experience
+
+## Software Development Intern
+
+**Pune Institute of Computer Technology (PICT)**  
+**Jan 2026 – Apr 2026 | Pune, Maharashtra**
+
+Worked on the design and development of a production-oriented MERN Stack application to digitize campus canteen operations. Contributed across the complete software development lifecycle, including requirement analysis, architecture design, backend development, frontend implementation, testing, deployment, and optimization.
+
+### Scope of Work
+
+- Designed and developed scalable REST APIs using **Node.js** and **Express.js**.
+- Built secure **JWT-based authentication** and role-based authorization.
+- Developed responsive user interfaces using **React.js** and **Tailwind CSS**.
+- Integrated **MongoDB Atlas** for cloud-based data management.
+- Optimized database operations to improve application performance.
+- Implemented PDF report generation and voucher management.
+- Collaborated with faculty mentors and student developers following software engineering best practices.
+- Deployed applications using **Vercel** and **Render**.
+
+**Skills**
+
+`React.js` `Node.js` `Express.js` `MongoDB` `REST APIs`
+`JWT Authentication` `Tailwind CSS` `Git`
+`GitHub` `Software Engineering`
+
+---
+
+# Achievements
+
+<p align="center">
+
+| Recognition | Details |
+|-------------|---------|
+| 🎓 Academic Excellence | Maintained **9.08 CGPA** in B.Tech Computer Engineering at PICT |
+| 💼 Software Internship | Successfully completed a Project-Based Software Development Internship at PICT |
+| 🚀 Product Development | Built and deployed multiple full-stack MERN applications |
+| ☁ Cloud Deployment | Experience deploying applications using Vercel, Render and MongoDB Atlas |
+| 🔐 Secure Development | Implemented JWT Authentication and Google OAuth in production projects |
+| 📚 Continuous Learning | Actively exploring AI, Machine Learning and System Design |
+
+</p>
+
+---
+
+# Certifications
+
+## AWS
+
+<p>
+
+<img src="https://img.shields.io/badge/AWS-Coming%20Soon-232F3E?style=for-the-badge&logo=amazonaws"/>
+
+</p>
+
+---
+
+## Oracle
+
+<p>
+
+<img src="https://img.shields.io/badge/Oracle-Coming%20Soon-F80000?style=for-the-badge&logo=oracle"/>
+
+</p>
+
+---
+
+## NPTEL
+
+<p>
+
+<img src="https://img.shields.io/badge/NPTEL-Cyber%20Security%20%26%20Privacy%20(Elite)-7C3AED?style=for-the-badge"/>
+
+</p>
+
+---
+
+## Cisco
+
+<p>
+
+<img src="https://img.shields.io/badge/Cisco-Coming%20Soon-1BA0D7?style=for-the-badge&logo=cisco"/>
+
+</p>
+
+---
+
+# Coding Profiles
+
+<p align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-Starting%20Soon-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-Starting%20Soon-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-Starting%20Soon-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-Starting%20Soon-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+</p>
+
+### Current Preparation
+
+- Data Structures & Algorithms
+- Competitive Programming
+- Problem Solving
+- System Design Fundamentals
+- SQL & Database Optimization
+- Backend Development
+- Machine Learning Fundamentals
+
+---
