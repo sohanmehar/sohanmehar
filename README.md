@@ -144,3 +144,131 @@ I believe software engineering is not just about writing code—it's about under
 | Product Engineering | ★★★★☆ | Building complete end-to-end software products |
 
 ---
+
+---
+
+# Featured Projects
+
+<details open>
+<summary><b>🚀 CETriQ — AI-Powered MHT-CET CAP Counselling Platform</b></summary>
+
+<br>
+
+An intelligent full-stack platform designed to simplify the Maharashtra MHT-CET CAP counselling process by helping students discover colleges, analyze historical cutoffs, simulate choice filling, and make informed admission decisions through AI-assisted insights.
+
+| Category | Details |
+|----------|---------|
+| **Tech Stack** | React.js • Node.js • Express.js • MongoDB Atlas • JWT • Google OAuth • Tailwind CSS • REST APIs |
+| **Scale** | 372+ Engineering Colleges • Multi-Year Cutoff Dataset • Thousands of Search Combinations |
+| **Performance** | Optimized REST APIs, Efficient Filtering, Responsive UI, Fast Search Experience |
+| **Security** | JWT Authentication, Google OAuth, Protected Routes, Role-Based Authorization |
+| **Impact** | Simplifies CAP counselling, improves college discovery, and assists students with data-driven decision making |
+| **Repository** | Frontend • Backend |
+| **Live Demo** | Coming Soon |
+
+### Highlights
+
+- Built a complete MERN stack platform focused on MHT-CET CAP counselling.
+- Designed an intelligent search engine supporting filters for branch, district, institute type, and category.
+- Developed historical cutoff analytics to visualize admission trends.
+- Implemented Google OAuth and JWT-based authentication.
+- Created responsive dashboards for desktop and mobile devices.
+- Deployed using Vercel, Render, and MongoDB Atlas.
+
+</details>
+
+---
+
+<details>
+<summary><b>🏫 PICT Canteen Management System</b></summary>
+
+<br>
+
+A role-based enterprise web application developed during a software development internship at Pune Institute of Computer Technology to digitize food ordering, voucher management, departmental billing, and operational workflows.
+
+| Category | Details |
+|----------|---------|
+| **Tech Stack** | React.js • Node.js • Express.js • MongoDB Atlas • JWT • Tailwind CSS • PDF Reports |
+| **Scale** | Multi-Department Architecture • Multiple User Portals • Real-Time Order Management |
+| **Performance** | Optimized Backend APIs, Efficient Database Queries, Responsive Interface |
+| **Security** | Role-Based Access Control, JWT Authentication, Protected APIs |
+| **Impact** | Reduced manual processes through digital ordering and automated billing workflows |
+| **Repository** | Private |
+| **Live Demo** | Internal Deployment |
+
+### Highlights
+
+- Designed four independent dashboards for Coordinators, Managers, Faculty, and Guests.
+- Developed secure voucher-based authentication and digital ordering workflow.
+- Built menu management, live order tracking, and automated PDF billing.
+- Implemented feedback management and reporting modules.
+- Improved backend scalability through optimized MongoDB Atlas operations.
+
+</details>
+
+---
+
+<details>
+<summary><b>💼 Personal Portfolio Website (In Progress)</b></summary>
+
+<br>
+
+A modern portfolio website showcasing projects, technical skills, achievements, certifications, and software engineering experience with a recruiter-focused design.
+
+| Category | Details |
+|----------|---------|
+| **Tech Stack** | React.js • Tailwind CSS • Framer Motion • Vercel |
+| **Scale** | Multi-Section Personal Portfolio |
+| **Performance** | Optimized Assets • Responsive Design |
+| **Security** | HTTPS Deployment |
+| **Impact** | Centralized professional portfolio for recruiters and collaborators |
+| **Repository** | Coming Soon |
+| **Live Demo** | Coming Soon |
+
+### Planned Features
+
+- Interactive project showcase
+- Resume download
+- GitHub integration
+- Skills visualization
+- Contact form
+- Dark luxury UI
+- Responsive design
+
+</details>
+
+---
+
+<details>
+<summary><b>📚 Data Structures & Algorithms Repository</b></summary>
+
+<br>
+
+A continuously growing collection of coding interview solutions, algorithm implementations, and problem-solving approaches covering fundamental computer science concepts.
+
+| Category | Details |
+|----------|---------|
+| **Tech Stack** | C++ • Python |
+| **Scale** | 200+ Planned Problems |
+| **Performance** | Optimized Algorithmic Solutions |
+| **Security** | N/A |
+| **Impact** | Strengthens problem-solving and interview preparation |
+| **Repository** | Coming Soon |
+
+### Topics Covered
+
+- Arrays
+- Strings
+- Linked Lists
+- Stacks & Queues
+- Trees
+- Graphs
+- Dynamic Programming
+- Greedy Algorithms
+- Binary Search
+- Recursion
+- Backtracking
+
+</details>
+
+---
