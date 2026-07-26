@@ -14,7 +14,7 @@
 
 [![PICT](https://img.shields.io/badge/PICT-Computer%20Engineering-6D28D9?style=for-the-badge)](#)
 
-[![CGPA](https://img.shields.io/badge/CGPA-9.08%2F10-4F46E5?style=for-the-badge)](#)
+[![CGPA](https://img.shields.io/badge/CGPA-9.1%2F10-4F46E5?style=for-the-badge)](#)
 
 [![MERN](https://img.shields.io/badge/MERN-Developer-7C3AED?style=for-the-badge)](#)
 
